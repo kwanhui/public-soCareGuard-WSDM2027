@@ -15,7 +15,10 @@ short_description: Privacy and conduct guardrail proxy for social service LLMs
 > **Status:** public snapshot of the system demonstrated in the paper accepted to the WSDM 2027 Demonstrations Track (notified 2026-11-22). Pinned versions in `requirements-lock.txt`.
 
 **Paper.** SoCareGuard: A Privacy and Professional-Ethics Guardrail Proxy for Commercial LLMs in Social Service Practice. Kwan Hui Lim, Terence Tuck Sheng Yow, You Jin Chung, Whee Peng Chan and
-Andrew Z H Yee. Accepted to the WSDM 2027 Demonstrations Track (notified 2026-11-22).
+Andrew Z H Yee. Accepted to the WSDM 2027 Demonstrations Track (DOI
+[10.1145/3862322.3872117](https://doi.org/10.1145/3862322.3872117), live once the proceedings are
+published). The camera-ready version is at
+[`docs/socareguard-wsdm2027-paper.pdf`](docs/socareguard-wsdm2027-paper.pdf).
 
 - Hosted demo (synthetic data only): https://kwanhui-socareguard.hf.space, which the Space page
   https://huggingface.co/spaces/kwanhui/socareguard also shows in a frame. The supervisor sign-in
@@ -544,16 +547,20 @@ the OpenAI `error` envelope, and a body that is not valid JSON or fails validati
 ## Citation
 
 If you use SoCareGuard, please cite the paper, which was accepted to the WSDM 2027 Demonstrations
-Track (notified 2026-11-22). The DOI will be added after publication, and
-[CITATION.cff](CITATION.cff) carries the same record.
+Track (notified 2026-11-22). [CITATION.cff](CITATION.cff) carries the same record. Page numbers
+will be added after publication.
 
 ```bibtex
 @inproceedings{Lim2027SoCareGuard,
   title     = {SoCareGuard: A Privacy and Professional-Ethics Guardrail Proxy for Commercial LLMs in Social Service Practice},
   author    = {Lim, Kwan Hui and Yow, Terence Tuck Sheng and Chung, You Jin and Chan, Whee Peng and Yee, Andrew Z H},
   booktitle = {Proceedings of the Twentieth ACM International Conference on Web Search and Data Mining (WSDM '27)},
+  publisher = {Association for Computing Machinery},
   year      = {2027},
   note      = {Demonstrations Track},
+  numpages  = {4},
+  isbn      = {979-8-4007-3117-4},
+  doi       = {10.1145/3862322.3872117},
   url       = {https://github.com/kwanhui/public-soCareGuard-WSDM2027}
 }
 ```
